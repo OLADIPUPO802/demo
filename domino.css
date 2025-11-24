@@ -1,0 +1,9 @@
+table, tr, th, caption, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+    padding: 0.5rem;
+}
+#summary{
+    text-align: center;
+}
+

@@ -1,0 +1,44 @@
+ html{
+       font-size: 22px;
+    }
+    body{
+      background-color:#333;
+      color: whitesmoke;
+     
+    }
+    #topic{
+      text-align: center;
+      color: whitesmoke
+    }
+    a{
+      color: aliceblue;
+    }
+
+a:hover, a:active {
+  color: lightgray;
+}
+
+a:active {
+  color: #eee;
+}
+#caption{
+  background-color: rgb(161, 194, 13);}
+
+#DS{
+  display:flex;
+  flex-direction:row;
+  
+  
+}
+#onepiece{
+  color:blue;
+}
+#onepiece:hover{
+  color: rgb(6, 6, 114);
+}
+#demonslayer{
+  color:blue;
+}
+#demonslayer:hover{
+  color: rgb(6, 6, 114);
+}
